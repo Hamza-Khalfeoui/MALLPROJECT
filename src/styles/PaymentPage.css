@@ -1,0 +1,273 @@
+.payment-page {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Header */
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.payment-back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-back-btn:hover {
+  opacity: 0.7;
+}
+
+.payment-back-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.payment-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  flex: 1;
+}
+
+.payment-header-spacer {
+  width: 32px;
+}
+
+/* Content */
+.payment-content {
+  flex: 1;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.payment-mode-label {
+  font-size: 14px;
+  color: #1a3a5c;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.payment-option {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 2px solid #e5e5e5;
+  transition: all 0.2s ease;
+}
+
+.payment-option.selected {
+  border-color: #2ecc71;
+}
+
+.payment-option-btn,
+.payment-option-header {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.payment-option-btn:hover,
+.payment-option-header:hover {
+  background: #fafafa;
+}
+
+.payment-option-btn.active,
+.payment-option-header.active {
+  background: #fafafa;
+}
+
+.payment-option-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.payment-option-btn svg,
+.payment-option-left svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.payment-option-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #000000;
+  text-align: left;
+}
+
+.payment-toggle {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.payment-toggle.expanded {
+  transform: rotate(180deg);
+}
+
+/* Card Section */
+.payment-card-section {
+  padding: 0 16px 16px 16px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.saved-cards-label {
+  font-size: 13px;
+  color: #1a3a5c;
+  font-weight: 500;
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.card-options {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.card-add-btn {
+  background: white;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a3a5c;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.card-add-btn:hover {
+  border-color: #999;
+  background: #fafafa;
+}
+
+.card-logo-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.card-logo-btn:hover {
+  transform: scale(1.05);
+}
+
+.card-logo-btn.selected {
+  position: relative;
+}
+
+.card-logo-btn.selected::after {
+  content: '✓';
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #2ecc71;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Saved Card Display */
+.saved-card-display {
+  margin-top: 12px;
+}
+
+.saved-card-image {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* Payment Button */
+.payment-button-container {
+  padding: 16px 20px;
+  background: white;
+  border-top: 1px solid #e5e5e5;
+}
+
+.make-payment-btn {
+  width: 100%;
+  padding: 16px;
+  background: #2d2d4d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.make-payment-btn:hover {
+  background: #1a1a2e;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.make-payment-btn:active {
+  transform: translateY(0);
+}
+
+/* Scrollbar styling */
+.payment-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.payment-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.payment-content::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 2px;
+}
+
+.payment-content::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

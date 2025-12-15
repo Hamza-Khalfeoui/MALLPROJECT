@@ -1,0 +1,241 @@
+.payment-success-page {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Header */
+.success-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.success-back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-back-btn:hover {
+  opacity: 0.7;
+}
+
+.success-back-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.success-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  flex: 1;
+}
+
+.success-header-spacer {
+  width: 32px;
+}
+
+/* Content */
+.success-content {
+  flex: 1;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  overflow-y: auto;
+}
+
+/* Success Circle */
+.success-circle {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.success-circle svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 2px 8px rgba(34, 197, 94, 0.3));
+}
+
+/* Success Message */
+.success-message {
+  text-align: center;
+}
+
+.success-heading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d2d4d;
+  line-height: 1.3;
+}
+
+/* XP Section */
+.xp-section {
+  width: 100%;
+  padding: 30px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.xp-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+
+.xp-level-display {
+  text-align: center;
+}
+
+.xp-level-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+  display: block;
+  margin-bottom: 16px;
+}
+
+/* Progress Bar */
+.xp-progress-container {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.xp-progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e5e5e5;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.xp-progress-fill {
+  height: 100%;
+  background: #22c55e;
+  border-radius: 20px;
+  transition: width 0.8s cubic-bezier(0.4, 0.0, 0.2, 1);
+  animation: fillProgress 0.8s ease-out;
+}
+
+@keyframes fillProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: var(--final-width, 70%);
+  }
+}
+
+.xp-percentage {
+  font-size: 14px;
+  font-weight: 700;
+  color: #22c55e;
+  min-width: 35px;
+  text-align: right;
+}
+
+/* XP Message */
+.xp-message {
+  margin: 0;
+  font-size: 14px;
+  color: #5a5a7a;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* XP Badge */
+.xp-badge {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.xp-badge svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 2px 8px rgba(34, 197, 94, 0.3));
+}
+
+/* Get Ticket Button */
+.get-ticket-btn {
+  width: 100%;
+  max-width: 340px;
+  padding: 16px;
+  background: #2d2d4d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.get-ticket-btn:hover {
+  background: #1a1a2e;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.get-ticket-btn:active {
+  transform: translateY(0);
+}
+
+/* Scrollbar styling */
+.success-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.success-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.success-content::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 2px;
+}
+
+.success-content::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

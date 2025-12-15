@@ -1,0 +1,207 @@
+/* Mobile Login Page Styles */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Section with Image */
+.header-section {
+  position: relative;
+  width: 100%;
+  height: 660px;
+  overflow: visible;
+  background: url('/Assets/R.jpg') center/cover no-repeat;
+  border-bottom-left-radius: 200px;
+  border-bottom-right-radius: 200px;
+}
+
+.mall-image {
+    width: 250px;
+    margin-left: 130px;
+    margin-top: 40px;
+    margin-top: -50px;
+}
+
+/* Decorative SVG */
+.decorative-svg {
+  position: absolute;
+  width: 170px;
+  margin-top: 150px;
+  left: 0;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.decorative-svg-right {
+    right: 0;
+    left: auto;
+    transform: scaleX(-1);
+}
+
+
+.decorative-circles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+
+
+
+
+/* Logo Section */
+.logo-section {
+  padding: 20px 0;
+  text-align: center;
+  background: white;
+}
+
+.mall-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: 8px;
+  line-height: 1.2;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Content Section */
+.content-section {
+  flex: 1;
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: white;
+}
+
+.welcome-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+.welcome-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 32px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  outline: none;
+}
+
+.btn-email {
+  background: #1a1a1a;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-email:hover {
+  background: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.btn-email:active {
+  transform: translateY(0);
+}
+
+.btn-google {
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.btn-google:hover {
+  background: #f9f9f9;
+  border-color: #ccc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-facebook {
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.btn-facebook:hover {
+  background: #f9f9f9;
+  border-color: #ccc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.btn-text {
+  flex: 1;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .login-container {
+    max-width: 100%;
+  }
+
+  .header-section {
+    height: 240px;
+  }
+
+  .mall-title {
+    font-size: 32px;
+    letter-spacing: 6px;
+  }
+
+  .welcome-title {
+    font-size: 24px;
+  }
+
+  .btn {
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 769px) {
+  .login-container {
+    max-width: 500px;
+    margin: 0 auto;
+    height: 100vh;
+  }
+}

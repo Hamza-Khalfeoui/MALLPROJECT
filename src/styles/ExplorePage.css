@@ -1,0 +1,433 @@
+.explore-page {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding-bottom: 20px;
+}
+
+/* Header */
+.explore-header {
+  background: linear-gradient(135deg, #2c5aa0 0%, #1e3d5c 100%);
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 4px 12px rgba(44, 90, 160, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.explore-back-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.explore-back-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.explore-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  flex: 1;
+  text-align: center;
+}
+
+.explore-header-spacer {
+  width: 40px;
+}
+
+/* Content */
+.explore-content {
+  padding: 0;
+}
+
+/* Featured Ad Section */
+.featured-ad-section {
+  padding: 16px 12px;
+}
+
+.featured-ad-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  height: 140px;
+}
+
+.featured-ad-image {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.featured-ad-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-ad-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #7B68EE 0%, #DA70D6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.95;
+}
+
+.featured-ad-discount {
+  background: white;
+  color: #7B68EE;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.featured-ad-content {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.featured-ad-title {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.featured-ad-category {
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  color: #999;
+  font-weight: 600;
+}
+
+.featured-ad-btn {
+  background: linear-gradient(135deg, #7B68EE 0%, #DA70D6 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  align-self: flex-start;
+}
+
+.featured-ad-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(123, 104, 238, 0.3);
+}
+
+/* Sections */
+.explore-section {
+  padding: 20px 12px;
+  border-bottom: 8px solid #f0f0f0;
+}
+
+.explore-section-title {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a1a;
+  padding: 0 4px;
+}
+
+/* Activities Grid */
+.activities-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.activity-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  height: 120px;
+  transition: all 0.3s;
+}
+
+.activity-card:active {
+  transform: scale(0.98);
+}
+
+.activity-card-image {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.activity-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.activity-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.activity-card-content {
+  flex: 1;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.activity-title {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.activity-description {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+  font-weight: 500;
+}
+
+/* Promotions Grid */
+.promotions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.promotion-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: relative;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s;
+}
+
+.promotion-card:active {
+  transform: scale(0.98);
+}
+
+.promotion-card-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+}
+
+.promotion-badge {
+  background: #FF6B6B;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.promotion-card-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+.promotion-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.promotion-card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 16px;
+  color: white;
+}
+
+.promotion-title {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.promotion-subtitle {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+/* Navigation Tabs */
+.explore-nav-tabs {
+  display: flex;
+  gap: 0;
+  padding: 0 12px;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+  margin: 8px 0;
+}
+
+.explore-nav-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 16px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #999;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.explore-nav-tab.active {
+  color: #2c5aa0;
+}
+
+.explore-nav-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #2c5aa0, #1e3d5c);
+  border-radius: 2px;
+}
+
+/* Boutiques Carousel */
+.boutiques-carousel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.boutique-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s;
+}
+
+.boutique-card:active {
+  transform: scale(0.98);
+}
+
+.boutique-card-image {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+}
+
+.boutique-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.boutique-discount-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(255, 107, 107, 0.95);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.boutique-card-content {
+  padding: 12px;
+}
+
+.boutique-name {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.boutique-category {
+  margin: 0;
+  font-size: 11px;
+  color: #999;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .featured-ad-card {
+    height: 120px;
+  }
+
+  .featured-ad-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .promotions-grid {
+    grid-template-columns: 1fr;
+  }
+}

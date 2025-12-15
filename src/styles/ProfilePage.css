@@ -1,0 +1,221 @@
+.profile-page {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Header */
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.profile-back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-back-btn:hover {
+  opacity: 0.7;
+}
+
+.profile-back-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.profile-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  flex: 1;
+}
+
+.profile-header-spacer {
+  width: 32px;
+}
+
+/* Content */
+.profile-content {
+  flex: 1;
+  padding: 30px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow-y: auto;
+}
+
+/* Profile Picture Section */
+.profile-picture-section {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.profile-picture-container {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.profile-picture {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 4px solid #2c5aa0;
+  object-fit: cover;
+  background: white;
+}
+
+.profile-edit-btn {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  border: 4px solid white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(44, 90, 160, 0.3);
+  transition: all 0.2s;
+}
+
+.profile-edit-btn:hover {
+  background: #1e3d5c;
+  transform: scale(1.05);
+}
+
+.profile-edit-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Profile Menu */
+.profile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-menu-item {
+  background: white;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.profile-menu-item:hover {
+  background: #fafafa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.menu-item-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.menu-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.menu-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.menu-arrow {
+  color: #999;
+  flex-shrink: 0;
+}
+
+/* Sign Out Button Container */
+.profile-button-container {
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.sign-out-btn {
+  width: 100%;
+  max-width: 340px;
+  padding: 16px;
+  background: #2d2d4d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sign-out-btn:hover {
+  background: #1a1a2e;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sign-out-btn:active {
+  transform: translateY(0);
+}
+
+/* Scrollbar styling */
+.profile-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.profile-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.profile-content::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 2px;
+}
+
+.profile-content::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
